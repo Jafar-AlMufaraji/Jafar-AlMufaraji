@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 280" width="1120" height="280">
+<defs><linearGradient id="ink" x2="1" y2=".2"><stop stop-color="#0c1c32"/><stop offset=".6" stop-color="#142540"/><stop offset="1" stop-color="#272957"/></linearGradient>
+<linearGradient id="gold" x2="1" y2=".45"><stop stop-color="#bf914b"/><stop offset=".42" stop-color="#ffebbd"/><stop offset="1" stop-color="#d2a458"/></linearGradient></defs>
+<rect width="1120" height="280" rx="24" fill="url(#ink)"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="54" y="62" font-size="18" font-weight="600" letter-spacing="4" fill="#e6c48a">BAGHDAD  /  IRAQ</text>
+<text x="49" y="160" font-size="88" font-family="Georgia,serif" fill="white">Jafar<tspan fill="#efca84">.</tspan></text>
+<text x="55" y="222" font-size="30" fill="#d7e0f1">Software Developer</text>
+<g transform="translate(862 128) scale(.91)">
+<path d="M0 -25 L155 55 L0 135 L-155 55 Z" fill="#202e59" stroke="#767dc0" stroke-width="2"/><path d="M0 -57 L155 23 L0 103 L-155 23 Z" fill="#292f67" stroke="#767dc0" stroke-width="2"/><path d="M0 -89 L155 -9 L0 71 L-155 -9 Z" fill="#101e39" stroke="url(#gold)" stroke-width="2"/>
+<path d="M-35 -26 L-64 -10 L-35 6 M35 -26 L64 -10 L35 6 M16 -36 L-16 16" fill="none" stroke="url(#gold)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-192 -52h20m-10 -10v20M175 43h16m-8 -8v16M93 -85h12m-6 -6v12" stroke="#e6c48a" stroke-width="2"/>
+</g></g></svg>

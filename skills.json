@@ -1,0 +1,74 @@
+{
+  "manual": [
+    "Git",
+    "SQLite",
+    "SQL",
+    "Go",
+    "Python",
+    "Oracle Database",
+    "MySQL"
+  ],
+  "topics": {
+    "winforms": "Windows Forms",
+    "dotnet": ".NET",
+    "sql-server": "SQL Server",
+    "entity-framework-core": "Entity Framework Core",
+    "visual-studio": "Visual Studio",
+    "mysql": "MySQL",
+    "postgresql": "PostgreSQL",
+    "docker": "Docker",
+    "react": "React",
+    "angular": "Angular",
+    "aspnet-core": "ASP.NET Core",
+    "nodejs": "Node.js",
+    "mongodb": "MongoDB",
+    "azure": "Azure",
+    "redis": "Redis",
+    "flutter": "Flutter",
+    "django": "Django",
+    "linux": "Linux"
+  },
+  "categories": {
+    "Languages": [
+      "C#",
+      "C++",
+      "Go",
+      "Python",
+      "SQL",
+      "TypeScript",
+      "JavaScript"
+    ],
+    "Frameworks & libraries": [
+      ".NET",
+      "Windows Forms",
+      "Entity Framework Core",
+      "ASP.NET Core",
+      "React",
+      "Angular",
+      "Django",
+      "Flutter",
+      "Node.js"
+    ],
+    "Databases": [
+      "SQL Server",
+      "SQLite",
+      "Oracle Database",
+      "PostgreSQL",
+      "MySQL",
+      "MongoDB",
+      "Redis"
+    ],
+    "Development tools": [
+      "Visual Studio",
+      "Git",
+      "CMake",
+      "Makefile",
+      "MSBuild"
+    ],
+    "Cloud & infrastructure": [
+      "Azure",
+      "Docker",
+      "Linux"
+    ]
+  }
+}

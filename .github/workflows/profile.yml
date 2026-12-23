@@ -1,0 +1,37 @@
+name: Refresh portfolio
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 3 * * *'
+  push:
+    branches: [main]
+    paths: ['skills.json', 'update.mjs', '.github/workflows/profile.yml']
+permissions:
+  contents: write
+concurrency: profile-refresh
+jobs:
+  refresh:
+    if: github.repository == 'Jafar-AlMufaraji/Jafar-AlMufaraji' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node update.mjs --test
+      - run: node update.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Publish activity image on the activity branch
+        run: |
+          set -eu
+          if git ls-remote --exit-code origin refs/heads/activity; then
+            git fetch origin refs/heads/activity:refs/remotes/origin/activity
+            git worktree add --detach ../activity origin/activity
+          else
+            git worktree add --detach ../activity HEAD
+            git -C ../activity switch --orphan activity
+          fi
+          cp generated/activity.svg ../activity/
+          cd ../activity
+          git add activity.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh public project activity'
+          git push origin HEAD:refs/heads/activity
