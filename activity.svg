@@ -1,31 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="794" viewBox="0 0 1120 794" role="img"><title>Activity and tools for 5 public projects</title><g font-family="Segoe UI,Arial,sans-serif"><rect x="0" y="0" width="1120" height="794" rx="22" fill="#101E35"/>
-<text x="42" y="65" font-size="39" font-weight="600" fill="#F4F6FC">5</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="794" viewBox="0 0 1120 794" role="img"><title>Activity and tools for 7 public projects</title><g font-family="Segoe UI,Arial,sans-serif"><rect x="0" y="0" width="1120" height="794" rx="22" fill="#101E35"/>
+<text x="42" y="65" font-size="39" font-weight="600" fill="#F4F6FC">7</text>
 <text x="42" y="101" font-size="21" font-weight="500" fill="#B3C2DC">Projects</text>
-<text x="286" y="65" font-size="39" font-weight="600" fill="#F4F6FC">16</text>
+<text x="286" y="65" font-size="39" font-weight="600" fill="#F4F6FC">19</text>
 <text x="286" y="101" font-size="21" font-weight="500" fill="#B3C2DC">Releases</text>
 <text x="528" y="65" font-size="39" font-weight="600" fill="#F4F6FC">0</text>
 <text x="528" y="101" font-size="21" font-weight="500" fill="#B3C2DC">Stars</text>
-<text x="756" y="65" font-size="39" font-weight="600" fill="#F4F6FC">33</text>
+<text x="756" y="65" font-size="39" font-weight="600" fill="#F4F6FC">43</text>
 <text x="756" y="101" font-size="21" font-weight="500" fill="#B3C2DC">Contributions · past year</text>
 <rect x="42" y="134" width="1036" height="1" rx="0" fill="#31415B"/>
 <text x="42" y="182" font-size="19" font-weight="700" fill="#E6C48A">RECENT PROJECTS</text>
-<text x="42" y="232" font-size="22" font-weight="500" fill="#F4F6FC">Queue Management System</text>
-<text x="408" y="232" font-size="19" font-weight="500" fill="#B3C2DC">Dec 23</text>
-<text x="42" y="277" font-size="22" font-weight="500" fill="#F4F6FC">Bank System</text>
-<text x="408" y="277" font-size="19" font-weight="500" fill="#B3C2DC">Dec 20</text>
-<text x="42" y="322" font-size="22" font-weight="500" fill="#F4F6FC">ATM System</text>
-<text x="408" y="322" font-size="19" font-weight="500" fill="#B3C2DC">Dec 20</text>
+<text x="42" y="232" font-size="22" font-weight="500" fill="#F4F6FC">Pizza Ordering Program</text>
+<text x="408" y="232" font-size="19" font-weight="500" fill="#B3C2DC">Dec 24</text>
+<text x="42" y="277" font-size="22" font-weight="500" fill="#F4F6FC">XO Game</text>
+<text x="408" y="277" font-size="19" font-weight="500" fill="#B3C2DC">Dec 24</text>
+<text x="42" y="322" font-size="22" font-weight="500" fill="#F4F6FC">Queue Management System</text>
+<text x="408" y="322" font-size="19" font-weight="500" fill="#B3C2DC">Dec 23</text>
 <rect x="524" y="170" width="1" height="173" rx="0" fill="#31415B"/>
 <text x="570" y="182" font-size="19" font-weight="700" fill="#E6C48A">LANGUAGES BY SOURCE SIZE</text>
-<rect x="570" y="213" width="339.54731363186653" height="12" rx="0" fill="#E6C48A"/>
+<rect x="570" y="213" width="353.33215898005045" height="12" rx="0" fill="#E6C48A"/>
 <circle cx="577" cy="262" r="6" fill="#E6C48A"/>
-<text x="592" y="269" font-size="20" font-weight="500" fill="#F4F6FC">C#  66.84%</text>
-<rect x="909.5473136318665" y="213" width="163.31958532283736" height="12" rx="0" fill="#999BE7"/>
+<text x="592" y="269" font-size="20" font-weight="500" fill="#F4F6FC">C#  69.55%</text>
+<rect x="923.3321589800505" y="213" width="149.9547926647682" height="12" rx="0" fill="#999BE7"/>
 <circle cx="833" cy="262" r="6" fill="#999BE7"/>
-<text x="848" y="269" font-size="20" font-weight="500" fill="#F4F6FC">C++  32.15%</text>
-<rect x="1072.8668989547039" y="213" width="5.133101045296167" height="12" rx="0" fill="#74B9C9"/>
+<text x="848" y="269" font-size="20" font-weight="500" fill="#F4F6FC">C++  29.52%</text>
+<rect x="1073.2869516448186" y="213" width="4.713048355181307" height="12" rx="0" fill="#74B9C9"/>
 <circle cx="577" cy="302" r="6" fill="#74B9C9"/>
-<text x="592" y="309" font-size="20" font-weight="500" fill="#F4F6FC">CMake  1.01%</text>
+<text x="592" y="309" font-size="20" font-weight="500" fill="#F4F6FC">CMake  0.93%</text>
 <rect x="42" y="359" width="1036" height="1" rx="0" fill="#31415B"/>
 <text x="42" y="400" font-size="19" font-weight="700" fill="#E6C48A">TOOLBOX</text>
 <rect x="42" y="426" width="1036" height="54" rx="9" fill="#272F55"/>
