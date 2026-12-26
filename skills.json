@@ -1,6 +1,7 @@
 {
   "manual": [
     "Git",
+    "ADO.NET",
     "SQLite",
     "SQL",
     "Go",
@@ -40,6 +41,7 @@
     ],
     "Frameworks & libraries": [
       ".NET",
+      "ADO.NET",
       "Windows Forms",
       "Entity Framework Core",
       "ASP.NET Core",
