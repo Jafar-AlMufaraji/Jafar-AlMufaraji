@@ -1,82 +1,92 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="794" viewBox="0 0 1120 794" role="img"><title>Activity and tools for 10 public projects</title><g font-family="Segoe UI,Arial,sans-serif"><rect x="0" y="0" width="1120" height="794" rx="22" fill="#101E35"/>
-<text x="42" y="65" font-size="39" font-weight="600" fill="#F4F6FC">10</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="885" viewBox="0 0 1120 885" role="img"><title>Activity and tools for 12 public projects</title><g font-family="Segoe UI,Arial,sans-serif"><rect x="0" y="0" width="1120" height="885" rx="22" fill="#101E35"/>
+<text x="42" y="65" font-size="39" font-weight="600" fill="#F4F6FC">12</text>
 <text x="42" y="101" font-size="21" font-weight="500" fill="#B3C2DC">Projects</text>
 <text x="286" y="65" font-size="39" font-weight="600" fill="#F4F6FC">19</text>
 <text x="286" y="101" font-size="21" font-weight="500" fill="#B3C2DC">Releases</text>
 <text x="528" y="65" font-size="39" font-weight="600" fill="#F4F6FC">0</text>
 <text x="528" y="101" font-size="21" font-weight="500" fill="#B3C2DC">Stars</text>
-<text x="756" y="65" font-size="39" font-weight="600" fill="#F4F6FC">53</text>
+<text x="756" y="65" font-size="39" font-weight="600" fill="#F4F6FC">64</text>
 <text x="756" y="101" font-size="21" font-weight="500" fill="#B3C2DC">Contributions · past year</text>
 <rect x="42" y="134" width="1036" height="1" rx="0" fill="#31415B"/>
 <text x="42" y="182" font-size="19" font-weight="700" fill="#E6C48A">RECENT PROJECTS</text>
-<text x="42" y="232" font-size="22" font-weight="500" fill="#F4F6FC">Traffic Light Simulator</text>
-<text x="408" y="232" font-size="19" font-weight="500" fill="#B3C2DC">Dec 26</text>
-<text x="42" y="277" font-size="22" font-weight="500" fill="#F4F6FC">Contact Management System</text>
-<text x="408" y="277" font-size="19" font-weight="500" fill="#B3C2DC">Dec 26</text>
-<text x="42" y="322" font-size="22" font-weight="500" fill="#F4F6FC">Number To Words Converter</text>
+<text x="42" y="232" font-size="22" font-weight="500" fill="#F4F6FC">Rukhsa</text>
+<text x="408" y="232" font-size="19" font-weight="500" fill="#B3C2DC">Dec 27</text>
+<text x="42" y="277" font-size="22" font-weight="500" fill="#F4F6FC">EnhancingCybersecurityInG…</text>
+<text x="408" y="277" font-size="19" font-weight="500" fill="#B3C2DC">Dec 27</text>
+<text x="42" y="322" font-size="22" font-weight="500" fill="#F4F6FC">Traffic Light Simulator</text>
 <text x="408" y="322" font-size="19" font-weight="500" fill="#B3C2DC">Dec 26</text>
-<rect x="524" y="170" width="1" height="173" rx="0" fill="#31415B"/>
+<rect x="524" y="170" width="1" height="213" rx="0" fill="#31415B"/>
 <text x="570" y="182" font-size="19" font-weight="700" fill="#E6C48A">LANGUAGES BY SOURCE SIZE</text>
-<rect x="570" y="213" width="379.77338836414566" height="12" rx="0" fill="#E6C48A"/>
+<rect x="570" y="213" width="458.1065893567541" height="12" rx="0" fill="#E6C48A"/>
 <circle cx="577" cy="262" r="6" fill="#E6C48A"/>
-<text x="592" y="269" font-size="20" font-weight="500" fill="#F4F6FC">C#  74.76%</text>
-<rect x="949.7733883641456" y="213" width="122.51854385630891" height="12" rx="0" fill="#999BE7"/>
+<text x="592" y="269" font-size="20" font-weight="500" fill="#F4F6FC">C#  90.18%</text>
+<rect x="1028.106589356754" y="213" width="33.09400964398157" height="12" rx="0" fill="#999BE7"/>
 <circle cx="833" cy="262" r="6" fill="#999BE7"/>
-<text x="848" y="269" font-size="20" font-weight="500" fill="#F4F6FC">C++  24.12%</text>
-<rect x="1072.2919322204546" y="213" width="3.8507326864308604" height="12" rx="0" fill="#74B9C9"/>
+<text x="848" y="269" font-size="20" font-weight="500" fill="#F4F6FC">C++  6.51%</text>
+<rect x="1061.2005990007356" y="213" width="7.17026543612344" height="12" rx="0" fill="#74B9C9"/>
 <circle cx="577" cy="302" r="6" fill="#74B9C9"/>
-<text x="592" y="309" font-size="20" font-weight="500" fill="#F4F6FC">CMake  0.76%</text>
-<rect x="1076.1426649068853" y="213" width="1.8573350931145869" height="12" rx="0" fill="#E9A999"/>
+<text x="592" y="309" font-size="20" font-weight="500" fill="#F4F6FC">TSQL  1.41%</text>
+<rect x="1068.370864436859" y="213" width="4.528961580971441" height="12" rx="0" fill="#E9A999"/>
 <circle cx="833" cy="302" r="6" fill="#E9A999"/>
-<text x="848" y="309" font-size="20" font-weight="500" fill="#F4F6FC">TSQL  0.37%</text>
-<rect x="42" y="359" width="1036" height="1" rx="0" fill="#31415B"/>
-<text x="42" y="400" font-size="19" font-weight="700" fill="#E6C48A">TOOLBOX</text>
-<rect x="42" y="426" width="1036" height="54" rx="9" fill="#272F55"/>
-<text x="64" y="461" font-size="22" font-weight="600" fill="#E6C48A">Category</text>
-<text x="365" y="461" font-size="22" font-weight="600" fill="#E6C48A">Technologies &amp; tools</text>
-<rect x="42" y="480" width="1036" height="70" rx="0" fill="#152641"/>
-<text x="64" y="523" font-size="22" font-weight="600" fill="#F4F6FC">Languages</text>
-<rect x="362" y="495" width="58" height="40" rx="10" fill="#273859"/>
-<text x="377" y="523" font-size="21" font-weight="500" fill="#F1F4FF">C#</text>
-<rect x="431" y="495" width="70" height="40" rx="10" fill="#273859"/>
-<text x="446" y="523" font-size="21" font-weight="500" fill="#F1F4FF">C++</text>
-<rect x="512" y="495" width="82" height="40" rx="10" fill="#273859"/>
-<text x="527" y="523" font-size="21" font-weight="500" fill="#F1F4FF">TSQL</text>
-<rect x="605" y="495" width="70" height="40" rx="10" fill="#273859"/>
-<text x="620" y="523" font-size="21" font-weight="500" fill="#F1F4FF">SQL</text>
-<rect x="686" y="495" width="58" height="40" rx="10" fill="#273859"/>
-<text x="701" y="523" font-size="21" font-weight="500" fill="#F1F4FF">Go</text>
-<rect x="755" y="495" width="106" height="40" rx="10" fill="#273859"/>
-<text x="770" y="523" font-size="21" font-weight="500" fill="#F1F4FF">Python</text>
-<rect x="42" y="549" width="1036" height="1.5" rx="0" fill="#536585"/>
-<text x="64" y="593" font-size="22" font-weight="600" fill="#F4F6FC">Frameworks &amp; libraries</text>
-<rect x="362" y="565" width="185" height="40" rx="10" fill="#273859"/>
-<text x="377" y="593" font-size="21" font-weight="500" fill="#F1F4FF">Windows Forms</text>
-<rect x="558" y="565" width="76" height="40" rx="10" fill="#273859"/>
-<text x="573" y="593" font-size="21" font-weight="500" fill="#F1F4FF">.NET</text>
-<rect x="645" y="565" width="268" height="40" rx="10" fill="#273859"/>
-<text x="660" y="593" font-size="21" font-weight="500" fill="#F1F4FF">Entity Framework Core</text>
-<rect x="924" y="565" width="112" height="40" rx="10" fill="#273859"/>
-<text x="939" y="593" font-size="21" font-weight="500" fill="#F1F4FF">ADO.NET</text>
-<rect x="42" y="619" width="1036" height="1.5" rx="0" fill="#536585"/>
-<rect x="42" y="620" width="1036" height="70" rx="0" fill="#152641"/>
-<text x="64" y="663" font-size="22" font-weight="600" fill="#F4F6FC">Databases</text>
-<rect x="362" y="635" width="148" height="40" rx="10" fill="#273859"/>
-<text x="377" y="663" font-size="21" font-weight="500" fill="#F1F4FF">SQL Server</text>
-<rect x="521" y="635" width="100" height="40" rx="10" fill="#273859"/>
-<text x="536" y="663" font-size="21" font-weight="500" fill="#F1F4FF">SQLite</text>
-<rect x="632" y="635" width="202" height="40" rx="10" fill="#273859"/>
-<text x="647" y="663" font-size="21" font-weight="500" fill="#F1F4FF">Oracle Database</text>
-<rect x="845" y="635" width="101" height="40" rx="10" fill="#273859"/>
-<text x="860" y="663" font-size="21" font-weight="500" fill="#F1F4FF">MySQL</text>
-<rect x="42" y="689" width="1036" height="1.5" rx="0" fill="#536585"/>
-<text x="64" y="733" font-size="22" font-weight="600" fill="#F4F6FC">Development tools</text>
-<rect x="362" y="705" width="101" height="40" rx="10" fill="#273859"/>
-<text x="377" y="733" font-size="21" font-weight="500" fill="#F1F4FF">CMake</text>
-<rect x="474" y="705" width="166" height="40" rx="10" fill="#273859"/>
-<text x="489" y="733" font-size="21" font-weight="500" fill="#F1F4FF">Visual Studio</text>
-<rect x="651" y="705" width="64" height="40" rx="10" fill="#273859"/>
-<text x="666" y="733" font-size="21" font-weight="500" fill="#F1F4FF">Git</text>
-<rect x="338" y="426" width="1.5" height="334" rx="0" fill="#617398"/>
-<rect x="42" y="479" width="1036" height="1.5" rx="0" fill="#617398"/>
-<rect x="42" y="426" width="1036" height="334" rx="9" fill="none" stroke="#CCB584" stroke-width="2"/></g></svg>
+<text x="848" y="309" font-size="20" font-weight="500" fill="#F4F6FC">PowerShell  0.89%</text>
+<rect x="1072.8998260178305" y="213" width="4.060036051615872" height="12" rx="0" fill="#B8CDA2"/>
+<circle cx="577" cy="342" r="6" fill="#B8CDA2"/>
+<text x="592" y="349" font-size="20" font-weight="500" fill="#F4F6FC">Shell  0.80%</text>
+<rect x="1076.9598620694464" y="213" width="1.04013793055357" height="12" rx="0" fill="#9BADCE"/>
+<circle cx="833" cy="342" r="6" fill="#9BADCE"/>
+<text x="848" y="349" font-size="20" font-weight="500" fill="#F4F6FC">Other  0.20%</text>
+<rect x="42" y="399" width="1036" height="1" rx="0" fill="#31415B"/>
+<text x="42" y="440" font-size="19" font-weight="700" fill="#E6C48A">TOOLBOX</text>
+<rect x="42" y="466" width="1036" height="54" rx="9" fill="#272F55"/>
+<text x="64" y="501" font-size="22" font-weight="600" fill="#E6C48A">Category</text>
+<text x="365" y="501" font-size="22" font-weight="600" fill="#E6C48A">Technologies &amp; tools</text>
+<rect x="42" y="520" width="1036" height="121" rx="0" fill="#152641"/>
+<text x="64" y="588.5" font-size="22" font-weight="600" fill="#F4F6FC">Languages</text>
+<rect x="362" y="535" width="58" height="40" rx="10" fill="#273859"/>
+<text x="377" y="563" font-size="21" font-weight="500" fill="#F1F4FF">C#</text>
+<rect x="431" y="535" width="70" height="40" rx="10" fill="#273859"/>
+<text x="446" y="563" font-size="21" font-weight="500" fill="#F1F4FF">C++</text>
+<rect x="512" y="535" width="82" height="40" rx="10" fill="#273859"/>
+<text x="527" y="563" font-size="21" font-weight="500" fill="#F1F4FF">TSQL</text>
+<rect x="605" y="535" width="142" height="40" rx="10" fill="#273859"/>
+<text x="620" y="563" font-size="21" font-weight="500" fill="#F1F4FF">PowerShell</text>
+<rect x="758" y="535" width="82" height="40" rx="10" fill="#273859"/>
+<text x="773" y="563" font-size="21" font-weight="500" fill="#F1F4FF">Shell</text>
+<rect x="851" y="535" width="70" height="40" rx="10" fill="#273859"/>
+<text x="866" y="563" font-size="21" font-weight="500" fill="#F1F4FF">SQL</text>
+<rect x="932" y="535" width="58" height="40" rx="10" fill="#273859"/>
+<text x="947" y="563" font-size="21" font-weight="500" fill="#F1F4FF">Go</text>
+<rect x="362" y="586" width="106" height="40" rx="10" fill="#273859"/>
+<text x="377" y="614" font-size="21" font-weight="500" fill="#F1F4FF">Python</text>
+<rect x="42" y="640" width="1036" height="1.5" rx="0" fill="#536585"/>
+<text x="64" y="684" font-size="22" font-weight="600" fill="#F4F6FC">Frameworks &amp; libraries</text>
+<rect x="362" y="656" width="185" height="40" rx="10" fill="#273859"/>
+<text x="377" y="684" font-size="21" font-weight="500" fill="#F1F4FF">Windows Forms</text>
+<rect x="558" y="656" width="76" height="40" rx="10" fill="#273859"/>
+<text x="573" y="684" font-size="21" font-weight="500" fill="#F1F4FF">.NET</text>
+<rect x="645" y="656" width="268" height="40" rx="10" fill="#273859"/>
+<text x="660" y="684" font-size="21" font-weight="500" fill="#F1F4FF">Entity Framework Core</text>
+<rect x="924" y="656" width="112" height="40" rx="10" fill="#273859"/>
+<text x="939" y="684" font-size="21" font-weight="500" fill="#F1F4FF">ADO.NET</text>
+<rect x="42" y="710" width="1036" height="1.5" rx="0" fill="#536585"/>
+<rect x="42" y="711" width="1036" height="70" rx="0" fill="#152641"/>
+<text x="64" y="754" font-size="22" font-weight="600" fill="#F4F6FC">Databases</text>
+<rect x="362" y="726" width="148" height="40" rx="10" fill="#273859"/>
+<text x="377" y="754" font-size="21" font-weight="500" fill="#F1F4FF">SQL Server</text>
+<rect x="521" y="726" width="100" height="40" rx="10" fill="#273859"/>
+<text x="536" y="754" font-size="21" font-weight="500" fill="#F1F4FF">SQLite</text>
+<rect x="632" y="726" width="202" height="40" rx="10" fill="#273859"/>
+<text x="647" y="754" font-size="21" font-weight="500" fill="#F1F4FF">Oracle Database</text>
+<rect x="845" y="726" width="101" height="40" rx="10" fill="#273859"/>
+<text x="860" y="754" font-size="21" font-weight="500" fill="#F1F4FF">MySQL</text>
+<rect x="42" y="780" width="1036" height="1.5" rx="0" fill="#536585"/>
+<text x="64" y="824" font-size="22" font-weight="600" fill="#F4F6FC">Development tools</text>
+<rect x="362" y="796" width="101" height="40" rx="10" fill="#273859"/>
+<text x="377" y="824" font-size="21" font-weight="500" fill="#F1F4FF">CMake</text>
+<rect x="474" y="796" width="166" height="40" rx="10" fill="#273859"/>
+<text x="489" y="824" font-size="21" font-weight="500" fill="#F1F4FF">Visual Studio</text>
+<rect x="651" y="796" width="64" height="40" rx="10" fill="#273859"/>
+<text x="666" y="824" font-size="21" font-weight="500" fill="#F1F4FF">Git</text>
+<rect x="338" y="466" width="1.5" height="385" rx="0" fill="#617398"/>
+<rect x="42" y="519" width="1036" height="1.5" rx="0" fill="#617398"/>
+<rect x="42" y="466" width="1036" height="385" rx="9" fill="none" stroke="#CCB584" stroke-width="2"/></g></svg>
