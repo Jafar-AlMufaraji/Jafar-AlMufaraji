@@ -17,22 +17,22 @@
 <text x="408" y="322" font-size="19" font-weight="500" fill="#B3C2DC">Dec 26</text>
 <rect x="524" y="170" width="1" height="213" rx="0" fill="#31415B"/>
 <text x="570" y="182" font-size="19" font-weight="700" fill="#E6C48A">LANGUAGES BY SOURCE SIZE</text>
-<rect x="570" y="213" width="458.1065893567541" height="12" rx="0" fill="#E6C48A"/>
+<rect x="570" y="213" width="458.11098181450495" height="12" rx="0" fill="#E6C48A"/>
 <circle cx="577" cy="262" r="6" fill="#E6C48A"/>
 <text x="592" y="269" font-size="20" font-weight="500" fill="#F4F6FC">C#  90.18%</text>
-<rect x="1028.106589356754" y="213" width="33.09400964398157" height="12" rx="0" fill="#999BE7"/>
+<rect x="1028.110981814505" y="213" width="33.09432695886538" height="12" rx="0" fill="#999BE7"/>
 <circle cx="833" cy="262" r="6" fill="#999BE7"/>
 <text x="848" y="269" font-size="20" font-weight="500" fill="#F4F6FC">C++  6.51%</text>
-<rect x="1061.2005990007356" y="213" width="7.17026543612344" height="12" rx="0" fill="#74B9C9"/>
+<rect x="1061.2053087733705" y="213" width="7.165463336567201" height="12" rx="0" fill="#74B9C9"/>
 <circle cx="577" cy="302" r="6" fill="#74B9C9"/>
 <text x="592" y="309" font-size="20" font-weight="500" fill="#F4F6FC">TSQL  1.41%</text>
-<rect x="1068.370864436859" y="213" width="4.528961580971441" height="12" rx="0" fill="#E9A999"/>
+<rect x="1068.3707721099377" y="213" width="4.529005005957813" height="12" rx="0" fill="#E9A999"/>
 <circle cx="833" cy="302" r="6" fill="#E9A999"/>
 <text x="848" y="309" font-size="20" font-weight="500" fill="#F4F6FC">PowerShell  0.89%</text>
-<rect x="1072.8998260178305" y="213" width="4.060036051615872" height="12" rx="0" fill="#B8CDA2"/>
+<rect x="1072.8997771158954" y="213" width="4.060074980409385" height="12" rx="0" fill="#B8CDA2"/>
 <circle cx="577" cy="342" r="6" fill="#B8CDA2"/>
 <text x="592" y="349" font-size="20" font-weight="500" fill="#F4F6FC">Shell  0.80%</text>
-<rect x="1076.9598620694464" y="213" width="1.04013793055357" height="12" rx="0" fill="#9BADCE"/>
+<rect x="1076.9598520963048" y="213" width="1.040147903695239" height="12" rx="0" fill="#9BADCE"/>
 <circle cx="833" cy="342" r="6" fill="#9BADCE"/>
 <text x="848" y="349" font-size="20" font-weight="500" fill="#F4F6FC">Other  0.20%</text>
 <rect x="42" y="399" width="1036" height="1" rx="0" fill="#31415B"/>
